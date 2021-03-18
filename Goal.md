@@ -29,6 +29,16 @@
   - Personen finden
   - Hashtag finden 
 
-#C
+# Can
+ - Detail Page von Post
+ - Post komentare
+ - Kommentar mit gifs
+ - Profil deaktiviren
+ - Profil bearbeiten
 
 # Could
+  - Story (Time consuming) 
+  - DM (Time consuming) 
+  - Post des Monats 
+  - Analytics (Time consuming) 
+  - LiveStreaming (Time consuming)
