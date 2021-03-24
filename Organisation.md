@@ -19,7 +19,6 @@ Frontend lead: Gregor
 
 ### Backend
 
-*   -
 *   Denis
 *   Cassandra
 *   Daniel
