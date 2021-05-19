@@ -4,7 +4,7 @@ Scrum Master: Niklas
 
 Product Owner: (Ganzes Team)
 
-Backend lead: ---
+Backend lead: Cassandra
 
 Frontend lead: Gregor
 
